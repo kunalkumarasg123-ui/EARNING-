@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="hi-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>30-Din Skill Roadmap PDF</title>
+<meta name="claude:search" content="A Hinglish sales page for a beginner skill roadmap PDF. Visitors read what is inside and tap a buy button to pay. Phone-first design with a day-by-day strip.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0ff;--card:#fff;--ink:#17153b;--hi:#4b39ef;--sun:#ffd23f;box-sizing:border-box;color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#110f2a;--card:#1d1a43;--ink:#f0efff;--hi:#9d92ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#110f2a;--card:#1d1a43;--ink:#f0efff;--hi:#9d92ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:32px 20px 120px}
+h1{font-size:2.5rem;line-height:1.08;font-weight:800;margin:0 0 16px}
+h2{font-size:1.35rem;margin:36px 0 10px}
+ul{background:var(--card);border-radius:14px;padding:16px 16px 16px 36px}
+details{border-bottom:1px solid var(--hi);padding:10px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;box-shadow:0 -4px 16px #0002}
+.bar b{font-size:1.6rem}
+.bar a{background:var(--sun);color:#17153b;font-weight:800;text-decoration:none;padding:12px 26px;border-radius:10px}
+#note{position:fixed;left:20px;right:20px;bottom:96px;background:var(--ink);color:var(--bg);padding:12px;border-radius:10px}
+
+.hero{background:linear-gradient(140deg,#4b39ef,#c2339b 60%,#e8590c);color:#fff;padding:44px 24px;border-radius:24px}
+.hero p{margin:0}
+.hero small{display:block;margin-top:18px;font-size:.95rem}
+.c{display:grid;gap:12px}
+.c div{padding:16px 18px;border-radius:16px;color:#17153b}
+.c div:nth-child(4n+1){background:#ffd23f}.c div:nth-child(4n+2){background:#8ff0c8}.c div:nth-child(4n+3){background:#ffb3d1}.c div:nth-child(4n){background:#a9d8ff}
+.c b{display:block;font-size:1.15rem}
+.cta{background:var(--hi);color:#fff;border-radius:20px;padding:24px;margin-top:40px;text-align:center}
+:root:not([data-theme=light]) .cta{color:#fff;background:#3b2bc4}
+.desc{border:4px solid #ffd23f;background:var(--card);border-radius:20px;padding:4px 18px 16px;margin-top:28px}.desc mark{background:#ffd23f;color:#17153b;font-weight:800;padding:2px 4px}
+</style>
+</head>
+<body>
+<main>
+<div class="hero"><h1>🔥 High-demand digital skill sikho aur online earning ki shuruaat karo 💰</h1>
+<p>Phone se ek creative skill, 30 din ke roadmap ke saath.</p>
+<p>Roz kya seekhna hai aur kya practice karni hai, sab ek saaf PDF roadmap mein.</p>
+<small>Beginners ke liye. Laptop zaroori nahi.</small></div>
+<section class="desc">
+<h2>🔥 HIGH-DEMAND SKILL SIKHO AUR ONLINE EARNING SHURU KARO! 💰</h2>
+<p>Kya aap bhi apne Smartphone se koi nayi digital skill seekhkar ghar baithe earning karna chahte hain?</p>
+<p>Is 30-Day Visual Roadmap PDF mein aapko milega ek proven step-by-step system—bina kisi faltu baat ke, sirf point-to-point practical blueprint!</p>
+<p>✅ No Laptop | No Face | No Voice | No Experience<br>✅ Zero Investment (Aage ₹1 bhi kharch nahi karna hai)<br>✅ High-Demand Digital Skill (Step-by-Step Training)<br>✅ Client Hunting Strategy (Instagram se Clients kaise layein)<br>✅ Copy-Paste DM Script (Clients ko close karne ke liye)<br>✅ Starter Rate Card (₹10,000+/Month Target Formula)</p>
+<p><mark>🎯 Itna sab kuch sirf ₹19 mein!</mark></p>
+<h3>यह Blueprint किसके लिए है?</h3>
+<p>✔️ Students jo apna kharcha khud nikalna chahte hain<br>✔️ Beginners jo sirf phone se freelancing shuru karna chahte hain<br>✔️ Part-time earning dhundh rahe log</p>
+<h3>आपको क्या मिलेगा?</h3>
+<p>📘 Colourful Visual Roadmap PDF (Lifetime Access)<br>🎥 Top-Reviewed Video Lessons ke Direct Links<br>📩 Ready-to-Use Client DM Script<br>🛠️ Free Pro Tools &amp; Resources ki List</p>
+<p>Abhi "Buy Now" par click karein aur apni earning journey shuru karein! 🚀</p>
+<p><mark>🚀 Smartphone se High-Demand Skill &amp; Earning<br>💰 No Face • No Voice • No Investment<br>👇 Get Life Time Secret Blueprint @ ₹19</mark></p>
+<small>₹10,000 ek target hai, guarantee nahi.</small>
+</section>
+<h2>Kya aapke saath bhi aisa hota hai?</h2>
+<ul><li>Samajh nahi aata shuru kahan se karein</li><li>Idhar-udhar dekhkar confuse ho jaate hain</li><li>Kuch din seekhkar chhod dete hain</li></ul>
+<h2>PDF mein kya milega</h2>
+<div class="c"><div><b>30 din ka plan</b>Har din ka ek clear kaam.</div><div><b>Practice tasks</b>Padho, phir khud banakar dekho.</div><div><b>Free tools ki list</b>Shuruaat ke liye kharcha nahi.</div><div><b>Video lessons ke links</b>Chune hue videos, sahi order mein.</div><div><b>Client dhundhne ka tareeka</b>Instagram se shuruaat kaise karein.</div><div><b>Copy-paste DM script</b>Client ko pehla message bhejne ke liye.</div><div><b>Starter rate card</b>Apne kaam ka daam tay karne ke liye.</div><div><b>Lifetime access</b>PDF hamesha aapke paas.</div></div>
+<h2>Aapka 30 din ka safar</h2>
+<div class="c"><div><b>Din 1–7: Shuruaat</b>Basics aur tools ki pehchaan.</div><div><b>Din 8–15: Practice</b>Chhote tasks roz.</div><div><b>Din 16–23: Apna kaam</b>Khud ke sample banao.</div><div><b>Din 24–30: Aage badho</b>Portfolio aur kaam dhundhna.</div></div>
+<h2>Kaise milegi PDF</h2>
+<ul><li>“Buy Now” dabao</li><li>UPI ya card se payment karo</li><li>PDF download karo</li></ul>
+<h2>Pehle wale page par mile reviews</h2>
+<div class="c">
+<div><b>Raviranjan Kumar ⭐⭐⭐⭐⭐</b>मैंने इससे पहले भी कई Online Courses खरीदे थे, लेकिन कहीं से भी सही और Practical रोडमैप नहीं मिला। इस ₹49 वाले Blueprint ने सच में गेम बदल दिया—सिर्फ़ फोन से काम शुरू कर दिया है!</div>
+<div><b>Shivam Singh ⭐⭐⭐⭐⭐</b>Bhai itne kam price me itna achha aur point-to-point roadmap diya hai, thanks brother! Koi faltu baat nahi, seedha kaam ki cheez aur best video links ek jagah mil gaye.</div>
+<div><b>Sujit Kumar ⭐⭐⭐⭐⭐</b>Bahut hi achha concept hai aapka! Maine Instagram se 1 bhi rupaya nahi kamaya tha, but aapke DM script aur roadmap ko follow karke mera pehla client close ho gaya. 🔥</div>
+<div><b>Kartik Kumar ⭐⭐⭐⭐⭐</b>Very good skill and clear roadmap. 30-day checklist sabse best lagi, ab roz pata rehta hai ki kya seekhna hai aur kahan apply karna hai.</div>
+<div><b>Aman Verma ⭐⭐⭐⭐⭐</b>Mujhe laga tha bina laptop ke kuch nahi ho sakta, par yeh guide lene ke baad samajh aaya ki sirf smartphone se bhi earning possible hai. 100% worth ₹49!</div>
+<div><b>Rohit Sharma ⭐⭐⭐⭐⭐</b>Pehle YouTube par alag-alag video dekhkar confuse ho jata tha. Is PDF me sabse best videos ek sequence me mil gaye, mera bahut time bach gaya.</div>
+<div><b>Priya Kumari ⭐⭐⭐⭐⭐</b>Main ek student hoon aur pocket money nikalna chahti thi. Is blueprint ka step-by-step plan beginners ke liye bahut easy hai, no face no voice!</div>
+<div><b>Deepak Yadav ⭐⭐⭐⭐⭐</b>Jo rate card aur client ko message karne wali script di hai, wohi sabse zyada kaam aayi. ₹49 me itna value kahin nahi milta bhai!</div>
+</div>
+<p>Kamaai har kisi ki alag hoti hai, koi guarantee nahi.</p>
+<h2>Sawaal</h2>
+<details><summary>Laptop chahiye?</summary>Nahi, shuruaat phone se ho sakti hai.</details>
+<details><summary>PDF kab milegi?</summary>Payment poora hote hi.</details>
+<details><summary>Kamaai ki guarantee hai?</summary>Nahi. Result aapki practice aur mehnat par depend karta hai.</details>
+<div class="cta"><h2 style="margin:0">Aaj se shuru karo</h2><p>🎯 Poora 30 din ka roadmap, video links, DM script aur tools list, sab sirf ₹19 mein.</p><p>Neeche “Buy Now” dabao aur apni journey shuru karo 🚀</p></div>
+</main>
+<div id="note" hidden>Payment link abhi joda nahi gaya hai.</div>
+<div class="bar"><b>₹19</b><a id="buy" href="#">Buy Now</a></div>
+<script>
+const PAYMENT_LINK = "https://topmate.io/nikhil_gupta127/2474220"; // yahan apna Topmate / Razorpay link daalein
+const b = document.getElementById('buy');
+if (PAYMENT_LINK) { b.href = PAYMENT_LINK; b.target = '_blank'; b.rel = 'noopener'; }
+else b.onclick = e => { e.preventDefault(); document.getElementById('note').hidden = false; };
+</script>
+</body>
+</html>
